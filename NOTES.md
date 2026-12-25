@@ -22,6 +22,10 @@ at spilltbeats.com/its-name (dubwise-fm is the manual and browser version, dubwi
 - Fonts: Bowlby One and Albert Sans, both SIL Open Font License 1.1.
 - The old site's photos were template stock. Don't use them.
 
+## Hidden until they are ready
+The track list, the row of Primordial sleeves, the empty Art frame and the Noisy people section were on the page as
+placeholders. Their markup is in commit c448aed, and their styles are still in `style.css`.
+
 ## Open questions for the owner
 1. Music: which old albums go up first? The owner wants to publish some in "beta/primordial" form: that is the
    Primordial shelf, with a Beta stamp on each sleeve. Titles, years, covers, track lists and audio are still to come.
