@@ -33,7 +33,6 @@ placeholders. Their markup is in commit c448aed, and their styles are still in `
 2. Art: which pieces, and what to say about each?
 3. Noisy people: the six names are from a 2007 page. Who stays, who is new, and is each one happy to be listed?
 4. Contact: how should people get in touch? Nothing personal goes on the page without the owner's yes.
-5. Dubwise FM: link to the lessons once they are online.
 
 ## Checked
 Layout from 320 to 1920 pixels wide in Chromium, and the echo's animation. Not checked: a real phone, Safari or
