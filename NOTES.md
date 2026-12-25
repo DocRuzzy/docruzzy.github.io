@@ -16,13 +16,13 @@ at spilltbeats.com/its-name (dubwise-fm is the manual and browser version, dubwi
 - The "by 2009!" line: the 2007 news. The button in the footer copies the 88 x 31 buttons of the time.
 - `media/mark.svg`: traced from the owner's brush drawing (dubwise-fm, `tools/logo/spillt-mark-drawing.jpeg`).
   The mark's paths are also inside `index.html`, so that they can be recoloured. Change both together.
-- `media/selector.jpg`: the owner's Dubwise FM screen saver art, made with an image generator (dubwise-fm, `CREDITS.md`).
 - `media/dubwise-screen.png` and `dubwise-eight-bars.mp3`: from the Dubwise simulator, v0.11.0-beta.
 - The echo chord in `echo.js` is made in code, not sampled.
 - Fonts: Bowlby One and Albert Sans, both SIL Open Font License 1.1.
 - The old site's photos were template stock. Don't use them.
 
 ## Hidden until they are ready
+The owner had the Dubwise selector picture taken off (2026-12-24): don't put it back.
 The track list, the row of Primordial sleeves, the empty Art frame and the Noisy people section were on the page as
 placeholders. Their markup is in commit c448aed, and their styles are still in `style.css`.
 
